@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-primary: #9f224e;
+  --color-primary-dark: #801b3e;
+  --color-bg-gray: #f7f7f7;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-bg-gray text-slate-900;
+  }
+}
+
+@layer utilities {
+  .wiki-content h2 {
+    font-weight: bold !important;
+    line-height: 28px !important;
+    font-size: 20px !important;
+    margin-top: 1.5rem !important;
+    margin-bottom: 1rem !important;
+  }
+  
+  .wiki-content h3 {
+    font-weight: bold !important;
+    font-style: normal !important;
+    margin-top: 1.25rem !important;
+    margin-bottom: 0.75rem !important;
+  }
+
+  .wiki-content img {
+    border-radius: 12px !important;
+    margin-top: 1.5rem !important;
+    margin-bottom: 0.75rem !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
+    @apply w-full object-cover;
+  }
+
+  .wiki-content img + p em {
+    display: block;
+    text-align: center;
+    font-size: 0.75rem;
+    color: #64748b;
+    margin-bottom: 1.5rem;
+  }
+}
