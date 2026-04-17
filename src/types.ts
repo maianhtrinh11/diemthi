@@ -14,6 +14,7 @@ export interface StudentResult {
 export interface School {
   id: string;
   name: string;
+  provinceId: string;
   cutoff2026: number; // For demo purposes, we'll treat this as the current goal or prediction
   history: {
     year: number;
@@ -22,6 +23,7 @@ export interface School {
   competitionRatio2026: string;
   quota2026: number;
   tier: 'high' | 'medium' | 'low';
+  description?: string;
 }
 
 export interface Province {
